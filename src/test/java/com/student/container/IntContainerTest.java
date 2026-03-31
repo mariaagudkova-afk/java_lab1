@@ -40,9 +40,7 @@ public class IntContainerTest {
         IntContainer container = new IntContainer();
         container.add(1);
 
-        assertThrows(IndexOutOfBoundsException.class, () -> {
-            container.get(5);
-        });
+        assertThrows(IndexOutOfBoundsException.class, () -> container.get(5));
     }
 
     @Test
@@ -50,9 +48,7 @@ public class IntContainerTest {
         IntContainer container = new IntContainer();
         container.add(1);
 
-        assertThrows(IndexOutOfBoundsException.class, () -> {
-            container.remove(5);
-        });
+        assertThrows(IndexOutOfBoundsException.class, () -> container.remove(5));
     }
 
     @Test
